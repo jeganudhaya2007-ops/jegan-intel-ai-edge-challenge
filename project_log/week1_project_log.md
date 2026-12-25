@@ -1,6 +1,6 @@
 # Week 1 – Project Log & Baseline Results (Intel: Emerging Technologies)
 
-**Student:** Jegan Udhaya S.  
+**Student:** Jegan Udhaya S. (`7376252BT141`)  
 **Department:** B.Tech Biotechnology (Batch 2025–2029)  
 **Institution:** Bannari Amman Institute of Technology (BIT)  
 **Challenge:** Challenge 54 – Intel Student / AI & Edge Challenges (Organizer: Intel)
